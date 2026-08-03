@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Interactive node/flowchart editor built directly on the HTML5 Canvas 2D API — no D3, no SVG.",
+  "description": "Interactive node/flowchart editor built directly on the HTML5 Canvas 2D API \u2014 no D3, no SVG.",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
@@ -13,6 +13,8 @@
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "typescript": "^7.0.2",
     "vite": "^8.2.0",
     "vitest": "^4.1.10"

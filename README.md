@@ -8,6 +8,8 @@ computation — coordinate transforms, hit-testing, graph mutation, JSON
 serialization — is isolated into plain TypeScript modules that import
 nothing from the DOM, specifically so they're unit-testable.
 
+![CanvasFlowEditor screenshot](docs/screenshot.png)
+
 ## Why Canvas, not SVG/D3
 
 This is one of a few small portfolio repos proving out different rendering
