@@ -1,0 +1,20 @@
+{
+  "name": "canvas-flow-editor",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Interactive node/flowchart editor built directly on the HTML5 Canvas 2D API — no D3, no SVG.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.2.0",
+    "vitest": "^4.1.10"
+  }
+}

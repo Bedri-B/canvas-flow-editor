@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CanvasFlowEditor</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="toolbar">
+        <div class="toolbar-title">CanvasFlowEditor</div>
+        <div class="toolbar-actions">
+          <button id="btn-export-png" type="button">Export PNG</button>
+          <button id="btn-export-json" type="button">Export JSON</button>
+          <label class="file-button" for="import-json">Import JSON</label>
+          <input id="import-json" type="file" accept="application/json" hidden />
+          <button id="btn-reset-view" type="button">Reset view</button>
+          <button id="btn-clear" type="button" class="danger">Clear</button>
+        </div>
+        <div class="toolbar-zoom" id="zoom-indicator">100%</div>
+      </header>
+      <main class="stage" id="stage">
+        <canvas id="canvas"></canvas>
+        <input id="node-editor" class="node-editor" type="text" spellcheck="false" autocomplete="off" />
+      </main>
+      <footer class="hint-bar">
+        Double-click empty canvas: new node &middot; Double-click a node: rename &middot;
+        Drag a node: move &middot; Drag from the dot on a node's border to another node: connect &middot;
+        Click a node or edge: select &middot; Delete/Backspace: remove selection &middot;
+        Drag empty background: pan &middot; Scroll: zoom
+      </footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
