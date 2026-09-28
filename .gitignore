@@ -4,7 +4,6 @@ dist-ssr
 *.local
 
 # editor/OS
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store

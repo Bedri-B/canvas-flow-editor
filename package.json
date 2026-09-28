@@ -5,8 +5,8 @@
   "type": "module",
   "description": "Interactive node/flowchart editor built directly on the HTML5 Canvas 2D API \u2014 no D3, no SVG.",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest"
